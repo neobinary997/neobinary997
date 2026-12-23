@@ -1,168 +1,201 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Neo — Agentic Full-Stack Engineer" />
+<img src="./assets/hero.svg" width="100%" alt="Neo — AI Forward Deployed Engineer (FDE)" />
 
 <br />
 
-[![Agent Engineering Notes](https://img.shields.io/badge/AGENT_ENGINEERING_NOTES-15C39A?style=for-the-badge&labelColor=0B1020)](https://neobinary997.github.io)
-[![End-to-End Delivery](https://img.shields.io/badge/END--TO--END_DELIVERY-FF5D8F?style=for-the-badge&labelColor=0B1020)](#delivery-pipeline)
-[![Commercial Collaboration](https://img.shields.io/badge/COMMERCIAL_COLLABORATION-7C5CFC?style=for-the-badge&labelColor=0B1020)](https://github.com/neobinary997/neobinary997/issues/new)
+[![AI FDE](https://img.shields.io/badge/AI_FORWARD_DEPLOYED_ENGINEER-15C39A?style=for-the-badge&labelColor=0B1020)](#核心能力)
+[![Backend & Middleware](https://img.shields.io/badge/HIGH_CONCURRENCY_BACKEND_%26_MIDDLEWARE-FF5D8F?style=for-the-badge&labelColor=0B1020)](#工程履历)
+[![Open to Roles & Collab](https://img.shields.io/badge/OPEN_TO_ROLES_%26_COLLAB-7C5CFC?style=for-the-badge&labelColor=0B1020)](#联系交流)
 
-### I turn complex business goals into reliable Agent products and production systems.
+### 深入企业真实业务现场，把 Agent 与 AI 场景快速推进到可稳定运行的生产环境。
 
-**Agent 全栈工程师｜从业务建模、架构与开发，到评测、可观测性和生产运维**
+**AI Forward Deployed Engineer (FDE)｜Agent 业务落地 · 企业系统集成 · 高并发后端与中间件工程**
 
-[About](#about-me) · [Proof](#selected-proof-of-work) · [Writing](https://neobinary997.github.io) · [Contact](#lets-build-something)
+[关于我](#关于我) · [核心能力](#核心能力) · [落地方法](#落地方法) · [工程履历](#工程履历) · [技术栈](#技术栈) · [联系交流](#联系交流)
+<!-- 后续补充案例时，可取消下方导航链接注释并替换上方导航 -->
+<!-- [关于我](#关于我) · [核心能力](#核心能力) · [落地案例](#落地案例) · [工程履历](#工程履历) · [技术栈](#技术栈) · [联系交流](#联系交流) -->
 
 </div>
 
 <br />
 
-## About me
+## 关于我
 
-I am an **Agentic Full-Stack Engineer** focused on turning complex business workflows into maintainable production systems. My work connects domain modeling, full-stack delivery, AI agents, evaluation, observability, and operations.
+我是一名专注企业级 AI 落地的 **AI Forward Deployed Engineer (FDE)**，目前的核心工作是深入客户与业务团队的真实场景，将 **Agent 与 AI 工作流**从需求拆解、原型验证（PoC）快速推进到稳定运行的生产系统。
 
 ```text
-Business goal  →  Product scope  →  Architecture  →  Build  →  Ship  →  Operate
+业务痛点拆解  →  快速原型 (PoC)  →  系统集成与护栏  →  评测与灰度  →  生产可观测与迭代
 ```
 
-My focus is not simply writing code. It is delivering a maintainable product that solves the right problem and runs reliably in production.
+在 AI 进入企业生产环境的过程中，真正的难点往往不只是模型调用，而是**存量系统集成、数据与权限边界、异常兜底、效果评测（Eval）与线上稳定性**。
 
-My differentiator is the intersection of **Agent engineering**, **end-to-end delivery**, and **commerce domain experience** — especially order workflows, exception handling, high-traffic scenarios, and production reliability.
+我拥有多年**高并发 C 端服务端开发与中间件研发**背景，经历过复杂业务链路与大流量生产环境考验。将扎实的后端工程化能力与 AI Agent 实践结合，是我推动 AI 真正产生业务价值的核心优势。
 
-## What I build
+## 核心能力
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### ⚡ AI & Automation
+### ⚡ AI / Agent 业务落地
 
-Agent-powered products, intelligent workflows, LLM integrations, internal tools, and process automation designed around real business outcomes.
-
-</td>
-<td width="33%" valign="top">
-
-### ◈ Full-Stack Products
-
-Modern web applications, dashboards, APIs, service integrations, data flows, and complete customer-facing product experiences.
+深入业务现场识别高价值 AI 切入点，基于 LangGraph、MCP、RAG 等范式设计可控的 Agent 工作流、工具编排与人机协同（HITL），快速打通从想法到业务可用的闭环。
 
 </td>
 <td width="33%" valign="top">
 
-### 🚀 Production Delivery
+### ◈ 企业集成与生产工程化
 
-Environment setup, CI/CD, containerization, deployment, observability, troubleshooting, and sustainable production operations.
+打通 AI 落地的“最后一公里”：对接存量业务 API、数据源与权限体系，建立输入输出护栏、自动化评测（Eval）与 LangSmith 全链路可观测，让系统可度量、可排障、可持续演进。
+
+</td>
+<td width="33%" valign="top">
+
+### 🧱 高并发后端与中间件
+
+具备多年 C 端大流量服务端及核心交易链路开发经验，深度参与过消息队列、任务调度与可观测组件建设，擅长以高可靠工程架构支撑复杂业务与 AI 生产级运行。
 
 </td>
 </tr>
 </table>
 
-## Selected proof of work
-
-| Work | What it demonstrates |
-|---|---|
-| [Neo's Agent Engineering Notes](https://neobinary997.github.io) | Original engineering notes on Agent architecture, tool contracts, evaluation, observability, and production operations |
-| [Agent minimum loop](https://neobinary997.github.io/posts/agent-loop-tools-and-guardrails) | A production-oriented breakdown of models, tools, guardrails, stopping conditions, and human escalation |
-| [Blog source](https://github.com/neobinary997/neobinary997.github.io) | A public VitePress knowledge system with structured categories, RSS, sitemap, local search, and automated deployment |
-
-I am gradually publishing anonymized engineering case studies focused on constraints, decisions, measurable outcomes where publishable, and lessons learned — while respecting confidentiality.
-
-## Business domain experience
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛍️ Retail & High-Traffic Commerce
-
-**What I did:** Delivered retail e-commerce systems through multiple major C-end promotion events, working in traffic- and order-peak scenarios where availability and response speed were critical.
-
-**Result:** Supported time-sensitive campaign delivery and built hands-on experience in capacity planning, critical-path protection, monitoring, and rapid incident response.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 Cross-Border Commerce & OMS
-
-**What I did:** Helped redesign the company's OMS and established a centralized Order Exception Center for complex cross-border order workflows.
-
-**Result:** Clarified the order lifecycle, centralized scattered exception handling into a visible and traceable closed loop, and improved processing efficiency and operational control.
-
-</td>
-</tr>
-</table>
-
-## Delivery pipeline
+## 落地方法
 
 <table>
 <tr align="center">
-<td><b>01</b><br/>Discover<br/><sub>Goals & constraints</sub></td>
+<td><b>01</b><br/>场景嵌入<br/><sub>对齐目标与约束</sub></td>
 <td>→</td>
-<td><b>02</b><br/>Design<br/><sub>Scope & architecture</sub></td>
+<td><b>02</b><br/>快速验证<br/><sub>最小闭环 PoC</sub></td>
 <td>→</td>
-<td><b>03</b><br/>Build<br/><sub>Frontend & backend</sub></td>
+<td><b>03</b><br/>系统集成<br/><sub>工具、数据与护栏</sub></td>
 <td>→</td>
-<td><b>04</b><br/>Validate<br/><sub>Quality & security</sub></td>
+<td><b>04</b><br/>评测上线<br/><sub>Eval 与灰度发布</sub></td>
 <td>→</td>
-<td><b>05</b><br/>Ship<br/><sub>CI/CD & deployment</sub></td>
-<td>→</td>
-<td><b>06</b><br/>Operate<br/><sub>Observe & improve</sub></td>
+<td><b>05</b><br/>稳态演进<br/><sub>Tracing 与持续调优</sub></td>
 </tr>
 </table>
 
-## Technology stack
+<!--
+====================================================================
+落地案例模板（后续准备补充脱敏案例时，直接取消此区块注释并填写内容）
+====================================================================
+
+## 落地案例
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 案例一：企业内部 [业务场景名称] Agent 落地
+
+**业务痛点：** 描述原有业务流程的瓶颈、人工成本或系统割裂问题。
+
+**方案与架构：** 基于 LangGraph / MCP / RAG 构建多步骤 Agent 工作流，对接企业现有 [ERP / CRM / 内部系统] 接口，设计权限校验、关键动作人工确认（HITL）与异常回退机制，并接入 LangSmith 进行链路追踪与 Eval 评测。
+
+**落地结果：** 填写真实可公开的效率提升、耗时缩短或准确率指标。
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ 案例二：[业务场景名称] 智能自动化工作流
+
+**业务痛点：** 描述场景特征与高频重复/复杂判断痛点。
+
+**方案与架构：** 描述数据接入、检索/工具编排设计、护栏策略与生产部署方式。
+
+**落地结果：** 填写上线规模、稳定性表现或业务收益。
+
+</td>
+</tr>
+</table>
+
+-->
+
+## 工程履历
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🛍️ 高并发 C 端零售与大促保障
+
+参与零售电商核心服务端研发，经历多次大型 C 端促销峰值考验。在流量与订单高峰场景下，积累了容量评估、核心链路保护、限流降级、监控告警与快速应急响应的实战经验。
+
+</td>
+<td width="33%" valign="top">
+
+### 🌍 跨境电商与 OMS 异常体系
+
+参与公司核心 OMS 系统重构，主导建立统一的**订单异常中心**。梳理复杂跨境订单生命周期，将分散的异常处理收敛为可视化、可追溯的闭环流程，提升了履约处理效率与运营可控性。
+
+</td>
+<td width="33%" valign="top">
+
+### ⚙️ 中间件与基础架构建设
+
+参与**消息队列、任务调度与可观测组件**等基础设施研发，熟悉异步解耦、分布式任务可靠性、链路追踪与指标监控等底层工程实践，为复杂业务系统与 AI 生产部署提供稳定底座。
+
+</td>
+</tr>
+</table>
+
+## 技术栈
 
 <div align="center">
 
-### Languages
+### AI & Agent 工程
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-7C5CFC?style=for-the-badge&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-15C39A?style=for-the-badge&logoColor=white)
+![Agent Eval](https://img.shields.io/badge/Agent_Evaluation-FF5D8F?style=for-the-badge&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-0B1020?style=for-the-badge&logo=langchain&logoColor=white)
+
+### 开发语言
+
+<sub>主力：Python · TypeScript &nbsp;|&nbsp; 后端补充：Java · Go</sub>
+
+<br /><br />
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-### Frontend & Backend
+### 后端、中间件与工程交付
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Message Queue](https://img.shields.io/badge/Message_Queue-FF6600?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Task Scheduler](https://img.shields.io/badge/Task_Scheduler-5B46F6?style=for-the-badge&logoColor=white)
+![Observability](https://img.shields.io/badge/Observability-FF5D8F?style=for-the-badge&logo=grafana&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-7C5CFC?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Delivery & Operations
-
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Observability](https://img.shields.io/badge/Observability-FF5D8F?style=for-the-badge&logo=grafana&logoColor=white)
 
 </div>
 
-## How I work
+## 工程理念
 
-- **Own the outcome** — translate business intent into scoped, shippable milestones.
-- **Design for change** — choose pragmatic architecture that can evolve with the product.
-- **Build production-first** — consider maintainability, security, performance, and observability early.
-- **Communicate clearly** — make progress, trade-offs, risks, and next steps visible.
-- **Use AI responsibly** — accelerate delivery with agents without outsourcing engineering judgment.
+- **业务价值优先** — 先拆解真实业务瓶颈和边界条件，再选择合适的 Agent 形态与技术路径，不做停留在 Demo 阶段的方案。
+- **生产标准前置** — 从设计初期即考虑权限控制、护栏兜底、效果评测、延迟成本与可观测性，缩短从 PoC 到稳定上线的距离。
+- **用后端工程化解 AI 不确定性** — 结合异步消息、状态机、任务调度与容错治理，让概率性的模型能力融入确定性的企业业务流程。
+- **高效对齐与交付** — 在业务方与研发团队之间透明沟通目标、技术取舍与风险，按里程碑持续交付可验证的成果。
 
-## Let's build something
+## 联系交流
 
 <div align="center">
 
-### Have a role, product idea, or technical challenge?
+### 正在寻找新的团队机会，也欢迎 AI 落地交流与合作
 
-I am open to **Agent engineering**, **full-stack / platform engineering**, **technical consulting**, and **end-to-end commercial delivery**.
+目前重点关注 **AI Forward Deployed Engineer (FDE)**、**AI / Agent 应用架构与工程落地** 相关岗位机会，同时也欢迎志同道合的伙伴探讨企业 AI 场景落地与技术合作。
 
-[![Start a conversation](https://img.shields.io/badge/START_A_CONVERSATION-7C5CFC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997/neobinary997/issues/new)
-[![Read my writing](https://img.shields.io/badge/READ_MY_WRITING-15C39A?style=for-the-badge&logo=rss&logoColor=white)](https://neobinary997.github.io)
-[![Explore my GitHub](https://img.shields.io/badge/EXPLORE_MY_GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997?tab=repositories)
+[![发起交流](https://img.shields.io/badge/START_A_CONVERSATION-7C5CFC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997/neobinary997/issues/new)
+[![浏览仓库](https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997?tab=repositories)
 
 <br />
 
-<sub>Design thoughtfully · Build pragmatically · Ship reliably</sub>
+<sub>深入业务现场 · 立足工程底座 · 交付生产级 AI</sub>
 
 </div>
