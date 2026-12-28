@@ -1,20 +1,18 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Neo — AI Forward Deployed Engineer (FDE)" />
+<img src="./assets/hero.svg" width="100%" alt="Neo — AI Application & Agent Engineer · Full-Stack Developer" />
 
 <br />
 
-[![AI FDE](https://img.shields.io/badge/AI_FORWARD_DEPLOYED_ENGINEER-15C39A?style=for-the-badge&labelColor=0B1020)](#核心能力)
-[![Backend & Middleware](https://img.shields.io/badge/HIGH_CONCURRENCY_BACKEND_%26_MIDDLEWARE-FF5D8F?style=for-the-badge&labelColor=0B1020)](#工程履历)
+[![AI Application & Agent](https://img.shields.io/badge/AI_APPLICATION_%26_AGENT-15C39A?style=for-the-badge&labelColor=0B1020)](#核心能力)
+[![Full-Stack Engineering](https://img.shields.io/badge/FULL--STACK_ENGINEERING-FF5D8F?style=for-the-badge&labelColor=0B1020)](#精选项目)
 [![Open to Roles & Collab](https://img.shields.io/badge/OPEN_TO_ROLES_%26_COLLAB-7C5CFC?style=for-the-badge&labelColor=0B1020)](#联系交流)
 
-### 深入企业真实业务现场，把 Agent 与 AI 场景快速推进到可稳定运行的生产环境。
+### 把大模型与 Agent 能力，做成架构清晰、可观测、可端到端交付的生产级应用。
 
-**AI Forward Deployed Engineer (FDE)｜Agent 业务落地 · 企业系统集成 · 高并发后端与中间件工程**
+**AI 应用与 Agent 研发 · 全栈工程师｜Agent 运行时与工具治理 · 全栈产品构建 · 高并发后端底座**
 
-[关于我](#关于我) · [核心能力](#核心能力) · [落地方法](#落地方法) · [工程履历](#工程履历) · [技术栈](#技术栈) · [联系交流](#联系交流)
-<!-- 后续补充案例时，可取消下方导航链接注释并替换上方导航 -->
-<!-- [关于我](#关于我) · [核心能力](#核心能力) · [落地案例](#落地案例) · [工程履历](#工程履历) · [技术栈](#技术栈) · [联系交流](#联系交流) -->
+[关于我](#关于我) · [精选项目](#精选项目) · [核心能力](#核心能力) · [工程实践](#工程实践) · [技术栈](#技术栈) · [联系交流](#联系交流)
 
 </div>
 
@@ -22,15 +20,48 @@
 
 ## 关于我
 
-我是一名专注企业级 AI 落地的 **AI Forward Deployed Engineer (FDE)**，目前的核心工作是深入客户与业务团队的真实场景，将 **Agent 与 AI 工作流**从需求拆解、原型验证（PoC）快速推进到稳定运行的生产系统。
+我是一名专注 **AI 应用开发、Agent 工程化与全栈系统构建** 的研发工程师，拥有 **6 年** 高并发后端与复杂业务系统开发经验。
 
 ```text
-业务痛点拆解  →  快速原型 (PoC)  →  系统集成与护栏  →  评测与灰度  →  生产可观测与迭代
+产品交互 (Web / IM / 扩展)  ⇄  Agent 编排 · MCP · Skills · RAG  ⇄  高可靠后端 · 权限护栏 · Eval 评测
 ```
 
-在 AI 进入企业生产环境的过程中，真正的难点往往不只是模型调用，而是**存量系统集成、数据与权限边界、异常兜底、效果评测（Eval）与线上稳定性**。
+在构建 AI 应用时，我更关注模型调用之外的**端到端工程闭环**：从 Web 控制台与流式交互体验，到 Agent 上下文预算、MCP 工具协议治理、业务规则 Skill 化、权限隔离与人机协同（HITL），再到离线评测（Eval）与高并发后端稳定性。
 
-我拥有多年**高并发 C 端服务端开发与中间件研发**背景，经历过复杂业务链路与大流量生产环境考验。将扎实的后端工程化能力与 AI Agent 实践结合，是我推动 AI 真正产生业务价值的核心优势。
+我习惯用 **Python + Java + TypeScript** 跨栈协作，既能打磨贴近用户的 AI 应用产品，也能把 Agent 运行时与企业级后端服务稳定跑在生产环境里。
+
+## 精选项目
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 [AgentFoundry](https://github.com/neobinary997/agent-foundry)
+
+**面向企业内部的单机多 Agent 控制面与运行时平台**
+
+- **原生 Agent 运行时**：同会话串行、跨会话虚拟线程并发，内置上下文预算管理（前缀缓存友好、渐进式观测折叠）与进展感知循环护栏。
+- **模型网关 & 远程 MCP**：统一适配多协议大模型接口与 Prompt Cache 遥测；基于官方 MCP SDK 实现工具白名单隔离、Schema 精简与只读工具并发执行。
+- **全栈开箱即用**：内置 PostgreSQL 17（`pgvector`）RAG 知识库、飞书流式卡片接入与 React 19 管理控制台，单容器统一交付。
+
+<sub>`Java 25` · `Spring Boot 4.1` · `React 19` · `TypeScript` · `Tailwind CSS` · `PostgreSQL / pgvector` · `MCP`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 📖 [旁译 Marginalia](https://github.com/neobinary997/marginalia-x)
+
+**面向 X（Twitter）的按需中文阅读与语境解读 Chrome 扩展**
+
+- **克制的 AI 阅读体验**：浏览时保留原文，支持整帖翻译、划词翻译与随滚动连续译读，已读译文自动命中本地缓存。
+- **上下文语境解读**：针对难懂术语、梗或回复语境提供「帮我理解」，自动结合页面上文做指代与语义解析。
+- **隐私优先与开放接入**：纯本地存储配置与缓存，支持接入任意兼容标准 Chat Completions 协议的云端或本地大模型服务。
+
+<sub>`JavaScript` · `Chrome Extension (MV3)` · `LLM API` · `Context Prompting` · `Local Cache`</sub>
+
+</td>
+</tr>
+</table>
 
 ## 核心能力
 
@@ -38,103 +69,51 @@
 <tr>
 <td width="33%" valign="top">
 
-### ⚡ AI / Agent 业务落地
+### 🤖 AI Agent 工程化
 
-深入业务现场识别高价值 AI 切入点，基于 LangGraph、MCP、RAG 等范式设计可控的 Agent 工作流、工具编排与人机协同（HITL），快速打通从想法到业务可用的闭环。
-
-</td>
-<td width="33%" valign="top">
-
-### ◈ 企业集成与生产工程化
-
-打通 AI 落地的“最后一公里”：对接存量业务 API、数据源与权限体系，建立输入输出护栏、自动化评测（Eval）与 LangSmith 全链路可观测，让系统可度量、可排障、可持续演进。
+精通基于 **LangGraph** 与原生 Agent Loop 的多步任务编排；擅长 **MCP 工具协议与统一网关**、**Agent Skills 业务规则渐进式加载**、上下文裁剪与记忆压缩、**HITL 人机协同**以及自动化 **Eval 评测回归**与多模型路由降本。
 
 </td>
 <td width="33%" valign="top">
 
-### 🧱 高并发后端与中间件
+### 🧩 AI 应用与全栈开发
 
-具备多年 C 端大流量服务端及核心交易链路开发经验，深度参与过消息队列、任务调度与可观测组件建设，擅长以高可靠工程架构支撑复杂业务与 AI 生产级运行。
+具备从前端交互（Web 控制台 / 浏览器扩展）到后端 API 的端到端产品研发能力，熟悉 **React / TypeScript / FastAPI / Spring Boot**、SSE 流式输出、IM 流式卡片接入及 **pgvector RAG** 检索链路构建。
+
+</td>
+<td width="33%" valign="top">
+
+### 🧱 高并发后端与系统架构
+
+6 年大型 C 端电商、跨境 ERP 与企业安全审计后端经验；擅长高并发聚合、海量数据检索治理、多级缓存、限流降级、分布式调度与全链路可观测，用确定性的后端架构兜底 AI 系统稳定性。
 
 </td>
 </tr>
 </table>
 
-## 落地方法
-
-<table>
-<tr align="center">
-<td><b>01</b><br/>场景嵌入<br/><sub>对齐目标与约束</sub></td>
-<td>→</td>
-<td><b>02</b><br/>快速验证<br/><sub>最小闭环 PoC</sub></td>
-<td>→</td>
-<td><b>03</b><br/>系统集成<br/><sub>工具、数据与护栏</sub></td>
-<td>→</td>
-<td><b>04</b><br/>评测上线<br/><sub>Eval 与灰度发布</sub></td>
-<td>→</td>
-<td><b>05</b><br/>稳态演进<br/><sub>Tracing 与持续调优</sub></td>
-</tr>
-</table>
-
-<!--
-====================================================================
-落地案例模板（后续准备补充脱敏案例时，直接取消此区块注释并填写内容）
-====================================================================
-
-## 落地案例
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 案例一：企业内部 [业务场景名称] Agent 落地
-
-**业务痛点：** 描述原有业务流程的瓶颈、人工成本或系统割裂问题。
-
-**方案与架构：** 基于 LangGraph / MCP / RAG 构建多步骤 Agent 工作流，对接企业现有 [ERP / CRM / 内部系统] 接口，设计权限校验、关键动作人工确认（HITL）与异常回退机制，并接入 LangSmith 进行链路追踪与 Eval 评测。
-
-**落地结果：** 填写真实可公开的效率提升、耗时缩短或准确率指标。
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ 案例二：[业务场景名称] 智能自动化工作流
-
-**业务痛点：** 描述场景特征与高频重复/复杂判断痛点。
-
-**方案与架构：** 描述数据接入、检索/工具编排设计、护栏策略与生产部署方式。
-
-**落地结果：** 填写上线规模、稳定性表现或业务收益。
-
-</td>
-</tr>
-</table>
-
--->
-
-## 工程履历
+## 工程实践
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🛍️ 高并发 C 端零售与大促保障
+### 📦 跨境 ERP · 企业级订单 Agent
 
-参与零售电商核心服务端研发，经历多次大型 C 端促销峰值考验。在流量与订单高峰场景下，积累了容量评估、核心链路保护、限流降级、监控告警与快速应急响应的实战经验。
-
-</td>
-<td width="33%" valign="top">
-
-### 🌍 跨境电商与 OMS 异常体系
-
-参与公司核心 OMS 系统重构，主导建立统一的**订单异常中心**。梳理复杂跨境订单生命周期，将分散的异常处理收敛为可视化、可追溯的闭环流程，提升了履约处理效率与运营可控性。
+从 0 到 1 主导订单 Agent 平台架构设计与上线：通过 **MCP 工具网关** 解耦存量 ERP 接口、以 **Agent Skills** 承载高精准业务 SOP、复用既有 RBAC 数据权限并结合飞书 **HITL 审批**与 **Eval 门禁回归**，将跨系统异常排查从分钟级缩短至秒级。
 
 </td>
 <td width="33%" valign="top">
 
-### ⚙️ 中间件与基础架构建设
+### 🛍️ 千万级 C 端零售 · 高并发与 LLM 管道
 
-参与**消息队列、任务调度与可观测组件**等基础设施研发，熟悉异步解耦、分布式任务可靠性、链路追踪与指标监控等底层工程实践，为复杂业务系统与 AI 生产部署提供稳定底座。
+负责大型会员电商首页 BFF 高并发重构、40 亿级商品评价检索治理与大促零故障保障；并在 C 端核心场景落地**商品评价大模型摘要与标签生产管道**，通过批处理限流、结构化输出校验与成本优化实现热销 SKU 全量覆盖。
+
+</td>
+<td width="33%" valign="top">
+
+### 🛡️ 安全审计与高可靠基础设施
+
+主导基于 **Netty** 的高并发 SSH/Telnet 透明代理与异步审计层、基于 **AST** 的亚毫秒级 SQL 指令拦截引擎，以及本地 + Redis Lua 多级限流防爆破与可配置分布式任务编排引擎。
 
 </td>
 </tr>
@@ -148,54 +127,48 @@
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-7C5CFC?style=for-the-badge&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-15C39A?style=for-the-badge&logoColor=white)
-![Agent Eval](https://img.shields.io/badge/Agent_Evaluation-FF5D8F?style=for-the-badge&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-0B1020?style=for-the-badge&logo=langchain&logoColor=white)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-2B7FFF?style=for-the-badge&logoColor=white)
+![RAG & pgvector](https://img.shields.io/badge/RAG_%26_pgvector-15C39A?style=for-the-badge&logo=postgresql&logoColor=white)
+![Agent Eval](https://img.shields.io/badge/Agent_Eval-FF5D8F?style=for-the-badge&logoColor=white)
+![HITL](https://img.shields.io/badge/HITL_%26_Guardrails-0B1020?style=for-the-badge&logoColor=white)
 
 ### 开发语言
 
-<sub>主力：Python · TypeScript &nbsp;|&nbsp; 后端补充：Java · Go</sub>
-
-<br /><br />
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-### 后端、中间件与工程交付
+### 全栈框架与后端底座
 
-![Message Queue](https://img.shields.io/badge/Message_Queue-FF6600?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Task Scheduler](https://img.shields.io/badge/Task_Scheduler-5B46F6?style=for-the-badge&logoColor=white)
-![Observability](https://img.shields.io/badge/Observability-FF5D8F?style=for-the-badge&logo=grafana&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 </div>
-
-## 工程理念
-
-- **业务价值优先** — 先拆解真实业务瓶颈和边界条件，再选择合适的 Agent 形态与技术路径，不做停留在 Demo 阶段的方案。
-- **生产标准前置** — 从设计初期即考虑权限控制、护栏兜底、效果评测、延迟成本与可观测性，缩短从 PoC 到稳定上线的距离。
-- **用后端工程化解 AI 不确定性** — 结合异步消息、状态机、任务调度与容错治理，让概率性的模型能力融入确定性的企业业务流程。
-- **高效对齐与交付** — 在业务方与研发团队之间透明沟通目标、技术取舍与风险，按里程碑持续交付可验证的成果。
 
 ## 联系交流
 
 <div align="center">
 
-### 正在寻找新的团队机会，也欢迎 AI 落地交流与合作
+### 欢迎技术交流，也在关注新的全职与项目合作机会
 
-目前重点关注 **AI Forward Deployed Engineer (FDE)**、**AI / Agent 应用架构与工程落地** 相关岗位机会，同时也欢迎志同道合的伙伴探讨企业 AI 场景落地与技术合作。
+目前重点关注 **AI 应用开发**、**AI Agent 工程化** 与 **全栈研发** 相关方向，欢迎通过邮件或 GitHub Issue 随时交流。
 
-[![发起交流](https://img.shields.io/badge/START_A_CONVERSATION-7C5CFC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997/neobinary997/issues/new)
-[![浏览仓库](https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997?tab=repositories)
+[![Email](https://img.shields.io/badge/EMAIL_ME-15C39A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:windman038154@gmail.com)
+[![Start a Conversation](https://img.shields.io/badge/START_A_CONVERSATION-7C5CFC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997/neobinary997/issues/new)
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neobinary997?tab=repositories)
 
 <br />
 
-<sub>深入业务现场 · 立足工程底座 · 交付生产级 AI</sub>
+<sub>📧 <a href="mailto:windman038154@gmail.com">windman038154@gmail.com</a> &nbsp;·&nbsp; 📍 Shenzhen, China</sub>
 
 </div>
