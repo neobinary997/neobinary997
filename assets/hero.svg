@@ -46,8 +46,8 @@
   <g font-family="Inter, PingFang SC, Hiragino Sans GB, Microsoft YaHei, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
     <text x="190" y="102" fill="#8D99BC" font-size="16" font-weight="700" letter-spacing="4">HELLO, I'M</text>
     <text x="190" y="182" fill="url(#accent)" font-size="88" font-weight="800" letter-spacing="-4">NEO</text>
-    <text x="194" y="226" fill="#F5F7FF" font-size="22" font-weight="650" letter-spacing="0.5">AI FORWARD DEPLOYED ENGINEER (FDE)</text>
-    <text x="194" y="264" fill="#9EA8C8" font-size="15" font-weight="450">企业级 AI / Agent 业务落地 · 高并发后端与中间件工程背景</text>
+    <text x="194" y="226" fill="#F5F7FF" font-size="21" font-weight="650" letter-spacing="0.5">AI APPLICATION &amp; AGENT · FULL-STACK</text>
+    <text x="194" y="264" fill="#9EA8C8" font-size="15" font-weight="450">专注 AI 应用开发 · Agent 工程化 · 全栈系统构建</text>
 
     <g transform="translate(194 298)">
       <rect width="240" height="34" rx="17" fill="#24D6A1" fill-opacity="0.13" stroke="#24D6A1" stroke-opacity="0.55"/>
@@ -55,8 +55,8 @@
       <text x="31" y="21.5" fill="#81F0CF" font-size="11.5" font-weight="700" letter-spacing="0.8">OPEN TO ROLES &amp; COLLAB</text>
     </g>
     <g transform="translate(448 298)">
-      <rect width="274" height="34" rx="17" fill="#8B6CFF" fill-opacity="0.13" stroke="#8B6CFF" stroke-opacity="0.55"/>
-      <text x="18" y="21.5" fill="#C2B5FF" font-size="11.5" font-weight="700" letter-spacing="0.8">AGENT · BACKEND · MIDDLEWARE</text>
+      <rect width="304" height="34" rx="17" fill="#8B6CFF" fill-opacity="0.13" stroke="#8B6CFF" stroke-opacity="0.55"/>
+      <text x="18" y="21.5" fill="#C2B5FF" font-size="11.5" font-weight="700" letter-spacing="0.8">AI AGENT · FULL-STACK · BACKEND</text>
     </g>
   </g>
 
@@ -70,10 +70,10 @@
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
       <text x="884" y="144" fill="#6D789C">$</text>
       <text x="902" y="144" fill="#DCE2F7">neo --profile</text>
-      <text x="884" y="176" fill="#24D6A1">✓</text><text x="906" y="176" fill="#9EA8C8">agent &amp; fde deployment</text>
-      <text x="884" y="206" fill="#24D6A1">✓</text><text x="906" y="206" fill="#9EA8C8">enterprise integration</text>
-      <text x="884" y="236" fill="#24D6A1">✓</text><text x="906" y="236" fill="#9EA8C8">high-concurrency c-end</text>
-      <text x="884" y="266" fill="#24D6A1">✓</text><text x="906" y="266" fill="#9EA8C8">mq · scheduler · o11y</text>
+      <text x="884" y="176" fill="#24D6A1">✓</text><text x="906" y="176" fill="#9EA8C8">agent runtime &amp; mcp</text>
+      <text x="884" y="206" fill="#24D6A1">✓</text><text x="906" y="206" fill="#9EA8C8">llm apps · rag · eval</text>
+      <text x="884" y="236" fill="#24D6A1">✓</text><text x="906" y="236" fill="#9EA8C8">full-stack (react · ts)</text>
+      <text x="884" y="266" fill="#24D6A1">✓</text><text x="906" y="266" fill="#9EA8C8">python · java · backend</text>
       <rect x="884" y="284" width="8" height="16" rx="2" fill="#8B6CFF"/>
     </g>
   </g>
