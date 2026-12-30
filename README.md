@@ -2,42 +2,31 @@
 
 <br />
 
-嗨，我是 **Neo**，坐标深圳。6 年后端与系统架构经验，目前专注 **AI 应用开发、Agent 运行时与全栈工程**。主力使用 **Python · Java · TypeScript**，偏好把大模型能力做成架构清晰、可观测、可独立部署的真实系统。
+嗨，我是 **Neo**，坐标深圳，有 6 年后端开发与系统架构经验。最近主要在做 [AgentFoundry](https://github.com/neobinary997/agent-foundry)，让团队能在自己的环境里部署、调试和运行 Agent。我也在开发 [Reins](https://github.com/neobinary997/reins)，用执行轨迹和独立测试发现 Agent 的行为回归。
+
+## [AgentFoundry](https://github.com/neobinary997/agent-foundry) · 企业内部多 Agent 平台
+
+团队可以在控制台为每个 Agent 配置模型、知识库和 MCP 工具，在 Playground 调试后接入飞书，供成员在私聊或群聊中使用。
+
+- **多轮任务**　上一轮查订单拿到运单号，下一轮追问物流时，Agent 可以沿用这个号码。如果原工具已停用或解绑，模型也会收到原因。
+- **运行调试**　逐步查看模型回复、工具调用和检索来源，定位哪一步耗时最多、消耗了多少 Token。
+- **自托管**　一个镜像交付 Java 后端和 React 控制台，业务数据和知识库向量共用 PostgreSQL，不需要单独部署向量数据库。
+
+[快速启动](https://github.com/neobinary997/agent-foundry#快速启动) · [运行时设计](https://github.com/neobinary997/agent-foundry/blob/main/docs/design/agent-runtime.md) · [MCP 工具权限](https://github.com/neobinary997/agent-foundry/blob/main/docs/design/mcp-integration.md#工具权限)
+
+## [Reins](https://github.com/neobinary997/reins) · 可嵌入 Go 应用的 Agent Harness SDK
+
+只依赖 Go 标准库。应用提供模型和工具，Reins 管理多轮调用、超时和会话历史，并记录每一步的执行轨迹，方便离线比较不同版本的表现。
+
+**两份代码修复都通过了公开测试，哪一份破坏了兼容性？** 在 Coding Agent 示例中，两份修复都能正确解析带逗号的 CSV 字段，但只有一份保留了原有的空行处理逻辑。运行示例无需 API 密钥或 Docker。
+
+[运行示例](https://github.com/neobinary997/reins/tree/main/examples/coding) · [接入 Go 应用](https://github.com/neobinary997/reins#在-go-应用里使用-reins) · [在 CI 中拦截回归](https://github.com/neobinary997/reins/blob/main/examples/coding/README.md#用退出码拦截回归)
+
+**其他项目** · [旁译 Marginalia](https://github.com/neobinary997/marginalia-x)，为 X 帖子提供中文翻译和语境解读的 Chrome 扩展。
+
+---
 
 📫 [windman038154@gmail.com](mailto:windman038154@gmail.com) &nbsp;·&nbsp; 💬 [发起交流](https://github.com/neobinary997/neobinary997/issues/new) &nbsp;·&nbsp; 📦 [全部仓库](https://github.com/neobinary997?tab=repositories)
-
-## 精选项目
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 [AgentFoundry](https://github.com/neobinary997/agent-foundry)
-
-企业内部的单机多 Agent 控制面与运行时平台，单容器交付后端 API 与 React 19 控制台，仅依赖 PostgreSQL 17（`pgvector`）。
-
-- 原生 Agent Loop、上下文预算管理与进展感知循环护栏
-- 多协议模型网关、Prompt Cache 遥测与远程 MCP 工具编排
-- 内置 `pgvector` RAG 知识库与飞书流式卡片接入
-
-<sub>`Java 25` · `Spring Boot` · `React 19` · `TypeScript` · `pgvector` · `MCP`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 📖 [旁译 Marginalia](https://github.com/neobinary997/marginalia-x)
-
-面向 X（Twitter）的按需中文阅读与语境解读 Chrome 扩展，保留原文，克制接入 AI 辅助理解。
-
-- 支持整帖/划词翻译与随滚动连续译读，本地缓存自动复用
-- 结合页面上下文提供「帮我理解」术语与指代解读
-- 纯本地存储，兼容标准 Chat Completions 模型接口
-
-<sub>`JavaScript` · `Chrome Extension (MV3)` · `LLM API` · `Local Cache`</sub>
-
-</td>
-</tr>
-</table>
 
 ## 生产级实践
 
