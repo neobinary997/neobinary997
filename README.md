@@ -16,7 +16,7 @@
 
 - 管理多轮工具调用、超时和会话历史
 - 保存执行轨迹，逐步复查模型回复和工具调用结果
-- 用独立测试发现公开测试遗漏的兼容性问题，示例无需密钥或 Docker
+- 用独立测试发现公开测试遗漏的兼容性问题
 
 <sub>`Go 1.22+` · `Trace` · `Eval` · [v0.1.0](https://github.com/neobinary997/reins/blob/main/docs/releases/v0.1.0.md)</sub>
 
