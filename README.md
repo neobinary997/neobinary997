@@ -2,25 +2,44 @@
 
 <br />
 
-嗨，我是 **Neo**，在深圳做 AI 应用和全栈开发，有 6 年后端开发与系统架构经验。最近在做两个项目。 [Reins](https://github.com/neobinary997/reins) 帮开发者检测 Agent 更新后的行为回归， [AgentFoundry](https://github.com/neobinary997/agent-foundry) 帮团队在内网部署和调试 Agent。
+嗨，我是 **Neo**，在深圳做 AI 应用和全栈开发，有 6 年后端开发与系统架构经验。
 
-## [Reins](https://github.com/neobinary997/reins) · Go Agent Harness SDK
+## 最近在做的项目
 
-在 Go 应用里接入模型和工具后，Reins 负责多轮调用、超时控制和会话历史。Reins 只依赖 Go 标准库。你可以保存模型和工具的调用轨迹，离线比较不同版本的表现。
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**两份修复都通过了公开测试，哪一份破坏了兼容性？** 在 Reins 仓库根目录运行 `go run ./examples/coding`，就能看到独立测试如何找出改变了 CSV 空行处理逻辑的那份修复。示例无需 API 密钥或 Docker。
+### 🧪 [Reins](https://github.com/neobinary997/reins)
 
-[运行示例](https://github.com/neobinary997/reins/tree/main/examples/coding) · [接入 Go 应用](https://github.com/neobinary997/reins#在-go-应用里使用-reins) · [在 CI 中拦截回归](https://github.com/neobinary997/reins/blob/main/examples/coding/README.md#用退出码拦截回归) · [v0.1.0 发布说明](https://github.com/neobinary997/reins/blob/main/docs/releases/v0.1.0.md)
+**可嵌入 Go 应用的 Agent Harness SDK**，只依赖标准库，能离线对比不同版本的表现。
 
-## [AgentFoundry](https://github.com/neobinary997/agent-foundry) · 企业内部多 Agent 平台
+- 管理多轮工具调用、超时和会话历史
+- 保存执行轨迹，逐步复查模型回复和工具调用结果
+- 用独立测试发现公开测试遗漏的兼容性问题，示例无需密钥或 Docker
 
-团队可以在控制台为每个 Agent 配置模型、知识库和 MCP 工具，在 Playground 调试后接入飞书，供成员在私聊或群聊中使用。
+<sub>`Go 1.22+` · `Trace` · `Eval` · [v0.1.0](https://github.com/neobinary997/reins/blob/main/docs/releases/v0.1.0.md)</sub>
 
-- **多轮任务**　查完订单再追问物流，Agent 可以沿用上一步查到的运单号。工具停用或解绑后，模型也能获知原因。
-- **运行调试**　逐步查看模型回复、工具调用和检索来源，对照每一步的耗时、Token 用量和缓存命中率。
-- **自托管**　一个镜像包含 Java 后端和 React 控制台，业务数据和知识库向量共用 PostgreSQL。
+[运行示例](https://github.com/neobinary997/reins/tree/main/examples/coding) · [接入 Go](https://github.com/neobinary997/reins#在-go-应用里使用-reins) · [CI 回归检查](https://github.com/neobinary997/reins/blob/main/examples/coding/README.md#用退出码拦截回归)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 [AgentFoundry](https://github.com/neobinary997/agent-foundry)
+
+**可自托管的企业多 Agent 平台**，用一个镜像部署后端和控制台，团队可在飞书里直接使用 Agent。
+
+- 按需配置模型、知识库和 MCP 工具
+- 跨轮复用工具结果，查完订单再追问物流时可沿用运单号
+- 逐步查看工具调用、检索来源、耗时和 Token 用量
+
+<sub>`Java 25` · `React 19` · `pgvector` · `MCP`</sub>
 
 [快速启动](https://github.com/neobinary997/agent-foundry#快速启动) · [运行时设计](https://github.com/neobinary997/agent-foundry/blob/main/docs/design/agent-runtime.md) · [MCP 工具权限](https://github.com/neobinary997/agent-foundry/blob/main/docs/design/mcp-integration.md#工具权限)
+
+</td>
+</tr>
+</table>
 
 **其他项目** · [旁译 Marginalia](https://github.com/neobinary997/marginalia-x)，为 X 帖子提供中文翻译和语境解读的 Chrome 扩展 · [全部仓库](https://github.com/neobinary997?tab=repositories)
 
