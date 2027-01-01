@@ -18,7 +18,7 @@
 - 保存执行轨迹，逐步复查模型回复和工具调用结果
 - 用独立测试发现公开测试遗漏的兼容性问题
 
-<sub>`Go 1.22+` · `Trace` · `Eval` · [v0.1.0](https://github.com/neobinary997/reins/blob/main/docs/releases/v0.1.0.md)</sub>
+<sub>`Go 1.22+` · `Trace` · `Eval` · [最新稳定版](https://github.com/neobinary997/reins/releases/latest)</sub>
 
 [运行示例](https://github.com/neobinary997/reins/tree/main/examples/coding) · [接入 Go](https://github.com/neobinary997/reins#在-go-应用里使用-reins) · [CI 回归检查](https://github.com/neobinary997/reins/blob/main/examples/coding/README.md#用退出码拦截回归)
 
